@@ -105,4 +105,4 @@
 
 
 ## Contact 📞
-For questions or feedback, feel free to reach out to me at vaishaliagrahari137@gmail.com .
+For questions or feedback, feel free to reach out to me at jagritishukla40@gmail.com.
